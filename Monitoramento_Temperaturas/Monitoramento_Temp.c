@@ -164,15 +164,12 @@ int main(){
     }
 
     int procurar=0;
-    int maior;
-    int menor;
     int opcao;
     int alterartemp;
     int alterarPC;
     int alterarHora;
     int maiormedia;
-    int comp;
-    int h; 
+
 
     float tempsred[lin][col];
 
@@ -210,8 +207,7 @@ int main(){
         }
     }
 
-    maior = temps[0][0];
-    menor = temps[0][0];
+
     maiormedia=medialinha[0];
 
     for (int i=0;i<lin;i++){
